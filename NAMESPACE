@@ -1,0 +1,6 @@
+export(mIBF)
+S3method(print, mIBF)
+S3method(summary, mIBF)
+S3method(print, summary.mIBF)
+importFrom(stats, model.frame, model.response, na.pass, rWishart, rnorm, var, setNames)
+importFrom(utils, txtProgressBar, setTxtProgressBar)

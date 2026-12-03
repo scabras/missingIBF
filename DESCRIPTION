@@ -1,0 +1,23 @@
+Package: missingIBF
+Type: Package
+Title: Intrinsic Bayes Factors for Variable Selection with Missing Covariates
+Version: 0.1.0
+Date: 2026-12-03
+Authors@R: person("Stefano", "Cabras", email = "stefano.cabras@uc3m.es",
+    role = c("aut", "cre"))
+Description: Objective Bayesian variable selection in the normal linear model
+    when some quantitative covariates have missing values, with the imputed
+    intrinsic Bayes factor (IBF). Minimal training samples are drawn from the
+    rows with missing covariates and completed with a multivariate normal
+    imputation model; the arithmetic IBF of every model against the null model
+    is averaged over the imputations. The function mIBF() returns the Bayes
+    factors of all models, the posterior probabilities of the most probable
+    ones, the posterior inclusion probabilities and the median probability
+    model, with a uniform or a Scott-Berger prior on the model space.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Depends: R (>= 3.5.0)
+Imports: stats, utils
+Suggests: BayesVarSel, mice, ggplot2
+URL: https://github.com/scabras/missingIBF
+BugReports: https://github.com/scabras/missingIBF/issues
